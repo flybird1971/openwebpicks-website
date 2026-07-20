@@ -1,0 +1,42 @@
+name: Content correction
+description: Report inaccurate, outdated, or unclear content.
+title: "[Correction] "
+labels:
+  - content-correction
+body:
+  - type: input
+    id: page
+    attributes:
+      label: OpenWebPicks page URL
+      placeholder: https://www.openwebpicks.com/...
+    validations:
+      required: true
+
+  - type: input
+    id: resource
+    attributes:
+      label: Resource name
+    validations:
+      required: true
+
+  - type: textarea
+    id: current
+    attributes:
+      label: Current content
+      description: Copy the inaccurate or outdated text.
+    validations:
+      required: true
+
+  - type: textarea
+    id: correction
+    attributes:
+      label: Suggested correction
+    validations:
+      required: true
+
+  - type: input
+    id: official_source
+    attributes:
+      label: Official reference URL
+    validations:
+      required: true

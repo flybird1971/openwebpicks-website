@@ -1,0 +1,45 @@
+name: Broken link
+description: Report an unavailable or incorrectly redirected external resource.
+title: "[Broken Link] "
+labels:
+  - broken-link
+body:
+  - type: input
+    id: page
+    attributes:
+      label: OpenWebPicks page URL
+      placeholder: https://www.openwebpicks.com/...
+    validations:
+      required: true
+
+  - type: input
+    id: resource
+    attributes:
+      label: Resource name
+    validations:
+      required: true
+
+  - type: input
+    id: external_url
+    attributes:
+      label: Broken external URL
+    validations:
+      required: true
+
+  - type: dropdown
+    id: issue
+    attributes:
+      label: What happened?
+      options:
+        - The page returns 404
+        - The domain no longer exists
+        - The link redirects to an unrelated website
+        - The service appears discontinued
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: Additional details
