@@ -32,6 +32,8 @@ Visit the live website:
 
 **https://www.openwebpicks.com/**
 
+![OpenWebPicks homepage](assets/openwebpicks-homepage.png)
+
 ## What You Can Find
 
 OpenWebPicks covers resources such as:
